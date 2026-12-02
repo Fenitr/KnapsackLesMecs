@@ -22,7 +22,7 @@
 | | |
 |---|---|
 | **Dépôt** | https://github.com/KnapsackLesMecs.git |
-| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui / Non |
+| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui |
 | **Date du dernier commit** | 02/12/2026 |
 
 Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/hackathon-sac-a-dos) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
@@ -58,15 +58,14 @@ main.py                    point d'entrée : contrôle, solveur, qualite_6, comp
 requirements.txt           dépendances à installer
 README.md                  ce compte rendu
 instances/                 les 10 instances JSON du sujet
-src/
-  charge_instance.py       charger une instance
-  valider.py               validation d'un sac
-  liste_candidats.py       lister les candidats
-  scores.py                calcul score et normalisation minmax
-  tirage.py                probabilités softmax, tirage par cumul, choix
-  tentative.py             tentative 
-  mesures.py               mesures de taux de de succes
-  trace_courbe.py          lit le CSV de compromis_10 et trace la courbe du taux de succès en fonction de T
+charge_instance.py       charger une instance
+valider.py               validation d'un sac
+liste_candidats.py       lister les candidats
+scores.py                calcul score et normalisation minmax
+tirage.py                probabilités softmax, tirage par cumul, choix
+tentative.py             tentative 
+mesures.py               mesures de taux de de succes
+trace_courbe.py          lit le CSV de compromis_10 et trace la courbe du taux de succès en fonction de T
 ```
 
 Format de nos fichiers CSV (une ligne par réglage et par graine) : colonnes et sens de chacune.
