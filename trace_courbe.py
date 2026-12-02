@@ -1,6 +1,6 @@
 import os
 import matplotlib.pyplot as plt
-from src.mesures import agreger_csv
+from mesures import agreger_csv
 
 def tracer_courbe(chemin_csv, chemin_image):
     resultats = agreger_csv(chemin_csv)

@@ -1,10 +1,10 @@
 import sys
 import random
-from src.charge_instance import charge_instance
-from src.scores import Critere, qualites, normaliser_minmax
-from src.tirage import probabilite, tirer_cumul
-from src.tentative import solveur
-from src.mesures import mesure_taux, ecrire_csv, agreger_csv, cible_optimum
+from charge_instance import charge_instance
+from scores import Critere, qualites, normaliser_minmax
+from tirage import probabilite, tirer_cumul
+from tentative import solveur
+from mesures import mesure_taux, ecrire_csv, agreger_csv, cible_optimum
 
 GRAINES = [101, 202, 303]
 

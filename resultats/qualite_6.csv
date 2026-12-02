@@ -1,0 +1,10 @@
+instance,politique,critere,T,graine,tentatives,succes
+qualite_6,uniforme,aucun,,101,300,248
+qualite_6,uniforme,aucun,,202,300,258
+qualite_6,uniforme,aucun,,303,300,245
+qualite_6,glouton,valeur,0,101,300,0
+qualite_6,glouton,valeur,0,202,300,0
+qualite_6,glouton,valeur,0,303,300,0
+qualite_6,glouton,densite,0,101,300,300
+qualite_6,glouton,densite,0,202,300,300
+qualite_6,glouton,densite,0,303,300,300
