@@ -275,11 +275,11 @@ Cochez une case :
 
 | Membre | Outil (nom, version ou modèle) | Usage (comprendre, concevoir, coder, déboguer, rédiger, traduire…) | Parties concernées (fichiers, fonctions, questions) |
 |---|---|---|---|
-| HERIFIONONANA Nomena Sarobidy  | Claude, Claude Sonnet 5.5 | comprendre et déboguer | fichiers, fonctions, questions |
-| RAFALIHARISON Manovasoa Adrien| Claude, Claude Sonnet 5.5 | comprendre et déboguer | fichiers, fonctions, questions |
-| ANDRIANJAFIMALA Fenitriniavo Amboara Joël | Claude, Claude Sonnet 5.5 | comprendre et déboguer | fichiers, fonctions, questions |
+| HERIFIONONANA Nomena Sarobidy  | Claude, Claude Sonnet 5.5 | comprendre le sujet et déboguer | fonctions, questions |
+| RAFALIHARISON Manovasoa Adrien| Claude, Claude Sonnet 5.5 | comprendre le sujet et déboguer |  fonctions, questions |
+| ANDRIANJAFIMALA Fenitriniavo Amboara Joël | Claude, Claude Sonnet 5.5 | comprendre le sujet et déboguer | fonctions, questions |
 | RAKOTOMALALA Mihaja Niaina | Claude, Claude Sonnet 5.5 | comprendre, déboguer et rédiger| fichiers, fonctions, questions |
-| ANDRINASAINA Sanadanirina | Claude, Claude Sonnet 5.5 | comprendre et déboguer | fichiers, fonctions, questions |
+| ANDRINASAINA Sanadanirina | Claude, Claude Sonnet 5.5 | comprendre me sujet et déboguer | fonctions, questions |
 
 ### Principales invites (prompts)
 
